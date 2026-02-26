@@ -1,0 +1,161 @@
+html, body{
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+#invloed-content{
+  background: #fff;
+}
+
+/* Carousel */
+.feature-carousel{
+  position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  overflow: hidden;
+  padding: 16px 0 70px;
+}
+
+/* track */
+.feature-track{
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  padding: 0;
+  scroll-padding-left: 0;
+  scroll-padding-right: 0;
+}
+
+.feature-track::-webkit-scrollbar{ display: none; }
+
+/* 1 slide */
+.feature-slide{
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+  box-sizing: border-box;
+  padding: 0 clamp(14px, 3vw, 42px);
+}
+
+/* Media */
+.feature-media{
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.feature-media img{
+  width: 100%;
+  height: clamp(520px, 72vh, 820px);
+  object-fit: cover;
+  display: block;
+}
+
+/* Tekst */
+.feature-meta{
+  width: 100%;
+  max-width: 1100px;
+  margin: 22px auto 0;
+  padding: 0;
+}
+
+.feature-title{
+  margin: 0 0 10px;
+  font-size: 34px;
+  line-height: 1.15;
+  font-weight: 900;
+  color: #000;
+}
+
+.feature-desc{
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.75;
+  color: rgba(0,0,0,.72);
+  max-width: 80ch;
+}
+
+/* Dots */
+.feature-dots{
+  width: 100%;
+  max-width: 1100px;
+  margin: 18px auto 0;
+  padding: 0;
+  display: flex;
+  gap: 10px;
+}
+
+.feature-dot{
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: rgba(0,0,0,.18);
+  display: inline-block;
+}
+
+.feature-dot.is-active{ background: rgba(0,0,0,.55); }
+
+a.feature-dot{ cursor: pointer; }
+
+/* Eindsectie */
+.power-end{
+  padding: 100px 0;
+  text-align: center;
+}
+
+/* container video */
+.power-end__image{
+  border-radius: 18px;
+  overflow: hidden;      
+  background: #000;      
+}
+
+/* Video in eindsectie */
+.power-end__image video{
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Logo/afbeelding in eindsectie */
+.power-end__image img{
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Grote heading in content blocks */
+.content-block h2{
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-size: clamp(38px, 5vw, 66px);
+  line-height: 1.1;
+}
+
+/* zwarte bg section */
+
+#contact-content{
+  background: #000;
+}
+
+/* witte tekst */
+#contact-content,
+#contact-content *{
+  color: #fff;
+}
+
+/* Leesbaarheid p iets zachter */
+#contact-content p{
+  color: rgba(255,255,255,0.9);
+}
+
+#contact-content .power-end__image{
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+}
